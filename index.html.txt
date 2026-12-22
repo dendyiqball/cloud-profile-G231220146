@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profil Cloud Computing</title>
+</head>
+<body>
+    <h1>Profil Mahasiswa</h1>
+
+    <p>Nama: Nama Mahasiswa</p>
+    <p>NIM: 123456</p>
+    <p>Program Studi: Informatika</p>
+
+    <h2>Tentang Saya</h2>
+    <p>Saya sedang mempelajari Cloud Computing.</p>
+</body>
+</html>
