@@ -1,0 +1,11 @@
+1. Apa perbedaan website lokal dan website yang dipublikasikan melalui cloud?
+Website lokal hanya dapat diakses melalui perangkat atau jaringan tertentu tempat website dijalankan. Sedangkan website yang dipublikasikan melalui cloud dapat diakses melalui internet menggunakan browser dari berbagai perangkat.
+
+2. Apa fungsi repository?
+Repository berfungsi sebagai tempat penyimpanan file proyek, seperti HTML, CSS, dan JavaScript. Repository juga digunakan untuk mengelola perubahan dan menyimpan riwayat perkembangan website.
+
+3. Apa keuntungan menggunakan hosting statis untuk website sederhana?
+Keuntungannya adalah gratis atau relatif murah, mudah digunakan, tidak membutuhkan pengelolaan server secara manual, memiliki performa yang baik, dan dapat diakses melalui internet.
+
+4. Apa risiko mempublikasikan informasi pribadi pada website publik?
+Risikonya adalah informasi pribadi dapat dilihat, disalin, atau disalahgunakan oleh orang lain. Oleh karena itu, kita tidak boleh mencantumkan informasi sensitif seperti password, nomor identitas, alamat rumah, dan data pribadi lainnya.
